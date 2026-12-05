@@ -21,24 +21,6 @@ I have knowledge and skills in the following areas:<br/>
 	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ubuntu.png" alt="Ubuntu" title="Ubuntu"/></code>
 </div><br/>
 
-<details>
-	<summary>Statistics:</summary>
-		<table>
-		  <tr>
-		    <th>
-		      <a href="https://github.com/Pomkis">
-		        <img align="center" src="https://github-readme-stats.vercel.app/api?username=Pomkis&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" alt="Pomkis's github stats" />
-		      </a>
-		    </th>
-		    <th>
-		      <a href="https://github.com/Pomkis">
-		        <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pomkis&layout=compact&theme=dark&hide_border=true" />
-		      </a>
-		    </th>
-		  </tr>
-		</table>
-</details>
-
 <!---
 Pomkis/Pomkis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
